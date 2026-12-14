@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Com'ète">
+  <title>Com'ète</title>
+  <rect width="64" height="64" rx="14" fill="#0A1225"/>
+  <path d="M30 8 C31.2 23 34.5 29 50 31 C34.5 33 31.2 39 30 54 C28.8 39 25.5 33 10 31 C25.5 29 28.8 23 30 8 Z" fill="#F7F3E8"/>
+  <circle cx="50" cy="50" r="5" fill="#A393E0"/>
+</svg>
