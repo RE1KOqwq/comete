@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Com'ète — Luxury branding & digital agency, Paris</title>
+    <meta name="description" content="Com'ète is a Paris-based agency for luxury branding, digital marketing and social media. Style, creativity, excellence.">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Étoile réutilisable (la même que dans le logo) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="star" viewBox="0 0 24 32">
+            <path d="M12 0 C12.5 11 14.5 15 24 16 C14.5 17 12.5 21 12 32 C11.5 21 9.5 17 0 16 C9.5 15 11.5 11 12 0 Z" fill="currentColor"/>
+        </symbol>
+    </svg>
+
+    <!-- Écran de chargement -->
+    <div class="loader" aria-hidden="true">
+        <div class="loader-panel loader-panel-top"></div>
+        <div class="loader-panel loader-panel-bottom"></div>
+        <div class="loader-content">
+            <span class="logo logo-loader">c<svg class="logo-star"><use href="#star"/></svg>m<span class="logo-dot">.</span></span>
+            <span class="loader-count"><span class="loader-num">0</span>%</span>
+        </div>
+        <div class="loader-line"></div>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"><span class="cursor-label">View</span></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="hover-media" aria-hidden="true"><div class="hover-media-inner"></div></div>
+
+    <header class="header">
+        <a href="#top" class="brand" aria-label="Com'ète — back to top">
+            <span class="logo">c<svg class="logo-star"><use href="#star"/></svg>m<span class="logo-dot">.</span></span>
+            <span class="brand-tagline">Style.<br>Creativity.<br>Excellence.</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#about" class="nav-link"><i>01</i>About</a>
+            <a href="#expertise" class="nav-link"><i>02</i>Expertise</a>
+            <a href="#work" class="nav-link"><i>03</i>Work</a>
+            <a href="#studio" class="nav-link"><i>04</i>Studio</a>
+            <a href="#contact" class="nav-link nav-cta magnetic">Let's talk</a>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <!-- ================= HERO 3D ================= -->
+        <section class="hero">
+            <canvas class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="hero-content container">
+                <p class="hero-kicker"><span class="kicker-line"></span>Paris · Luxury branding &amp; digital agency</p>
+                <h1 class="hero-title">
+                    <span class="hero-row">We make</span>
+                    <span class="hero-row hero-row-indent">luxury <em>leave</em></span>
+                    <span class="hero-row"><em>a trail.</em></span>
+                </h1>
+                <div class="hero-bottom">
+                    <p class="hero-text">Com’ète helps luxury houses shine in the digital sky — with brand identities, campaigns and social content as precise as a craftsman’s stitch.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-gold magnetic"><span>Start a project</span></a>
+                        <a href="#about" class="btn btn-ghost magnetic"><span>Discover the agency</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-foot container">
+                <span>Style ✦ Creativity ✦ Excellence</span>
+                <span class="hero-coords">48°51′N · 2°21′E</span>
+                <span class="scroll-cue">Scroll<i></i></span>
+            </div>
+        </section>
+
+        <!-- ================= BANDEAU ================= -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Luxury branding</span><svg><use href="#star"/></svg>
+                <span class="outline">Digital marketing</span><svg><use href="#star"/></svg>
+                <span>Social media</span><svg><use href="#star"/></svg>
+                <span class="outline">Art direction</span><svg><use href="#star"/></svg>
+                <span>Luxury branding</span><svg><use href="#star"/></svg>
+                <span class="outline">Digital marketing</span><svg><use href="#star"/></svg>
+                <span>Social media</span><svg><use href="#star"/></svg>
+                <span class="outline">Art direction</span><svg><use href="#star"/></svg>
+            </div>
+        </div>
+
+        <!-- ================= MANIFESTE ================= -->
+        <section class="manifesto">
+            <div class="container">
+                <p class="eyebrow">( Manifesto )</p>
+                <p class="manifesto-text" data-words>A comet is rare. It crosses the night, leaves a trail of light, and everyone who saw it remembers. We believe luxury brands deserve the same: fewer words, more meaning, and a presence that lingers long after the screen goes dark.</p>
+            </div>
+        </section>
+
+        <!-- ================= VIDÉO QUI S'OUVRE ================= -->
+        <section class="reel">
+            <div class="reel-pin">
+                <div class="reel-frame">
+                    <video class="reel-video" src="assets/video/paris-night.mp4" poster="assets/video/paris-night.jpg" muted loop playsinline preload="metadata"></video>
+                    <div class="reel-shade"></div>
+                </div>
+                <div class="reel-words" aria-hidden="true">
+                    <span class="reel-word reel-left">Born</span>
+                    <span class="reel-word reel-right">in Paris</span>
+                </div>
+                <p class="reel-caption">Where light has always been a craft.</p>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT US ================= -->
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <div class="about-head">
+                    <p class="eyebrow">( 01 — About us )</p>
+                    <h2 class="title split">A comet is rare, brilliant, <em>and unforgettable.</em> So should your brand be.</h2>
+                </div>
+
+                <figure class="about-media reveal-img">
+                    <img src="assets/img/arches.jpg" alt="Sunlight through stone arches" data-speed="0.85" loading="lazy">
+                </figure>
+
+                <div class="about-text">
+                    <p class="fade-up">Com’ète is a communication agency founded in Paris and dedicated to luxury, fashion and lifestyle houses. We work at the meeting point of heritage and digital culture: we protect what makes a maison timeless, and we give it the tools to be desired online, everywhere in the world.</p>
+                    <p class="fade-up">Our multidisciplinary team — copywriter, graphic designer, videographer, developer, web designer and UX/UI designer — builds every project in-house, from the first idea to the final pixel. One team, one vision, one standard: excellence.</p>
+                    <a href="#studio" class="link-arrow fade-up">Meet the studio <svg><use href="#star"/></svg></a>
+                </div>
+
+                <figure class="about-media-small reveal-img">
+                    <img src="assets/img/clock.jpg" alt="Close-up of a vintage clock face" data-speed="1.15" loading="lazy">
+                </figure>
+            </div>
+
+            <div class="container facts">
+                <div class="fact"><span class="fact-num" data-count="6">0</span><span class="fact-label">Talents under one roof</span></div>
+                <div class="fact"><span class="fact-num" data-count="3">0</span><span class="fact-label">Crafts, one signature</span></div>
+                <div class="fact"><span class="fact-num" data-count="2">0</span><span class="fact-label">Languages — English &amp; Français</span></div>
+                <div class="fact"><span class="fact-num">SAS</span><span class="fact-label">Based in Paris, France</span></div>
+            </div>
+        </section>
+
+        <!-- ================= EXPERTISE (scroll horizontal) ================= -->
+        <section class="expertise" id="expertise">
+            <div class="h-pin">
+                <div class="h-intro container">
+                    <p class="eyebrow">( 02 — Expertise )</p>
+                    <h2 class="title split">Three crafts, <em>one signature.</em></h2>
+                </div>
+                <div class="h-track">
+                    <article class="panel">
+                        <div class="panel-media">
+                            <video src="assets/video/diamond.mp4" poster="assets/video/diamond.jpg" muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="panel-body">
+                            <span class="panel-num">01</span>
+                            <h3>Luxury branding</h3>
+                            <p>Brand platforms, visual identities, art direction and tone of voice. We translate a maison’s savoir-faire into a language that feels as refined on a screen as it does in a boutique.</p>
+                            <ul class="tags"><li>Identity</li><li>Art direction</li><li>Brand book</li></ul>
+                        </div>
+                    </article>
+                    <article class="panel">
+                        <div class="panel-media">
+                            <video src="assets/video/perfume.mp4" poster="assets/video/perfume.jpg" muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="panel-body">
+                            <span class="panel-num">02</span>
+                            <h3>Digital marketing</h3>
+                            <p>Websites, e-commerce experiences and digital campaigns designed for international clients — elegant, fast and built to turn curiosity into desire.</p>
+                            <ul class="tags"><li>Web design</li><li>UX / UI</li><li>Campaigns</li></ul>
+                        </div>
+                    </article>
+                    <article class="panel">
+                        <div class="panel-media">
+                            <video src="assets/video/heels.mp4" poster="assets/video/heels.jpg" muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="panel-body">
+                            <span class="panel-num">03</span>
+                            <h3>Social media</h3>
+                            <p>Editorial lines, photo and video content, launches and community management. We tell stories that people want to save, share and remember.</p>
+                            <ul class="tags"><li>Content</li><li>Video</li><li>Community</li></ul>
+                        </div>
+                    </article>
+                    <article class="panel panel-end">
+                        <svg class="panel-end-star"><use href="#star"/></svg>
+                        <p class="panel-end-text">Every project begins with <em>a single spark.</em></p>
+                        <a href="#contact" class="btn btn-gold magnetic"><span>Share yours</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TRAVAUX (concepts) ================= -->
+        <section class="work" id="work">
+            <div class="container">
+                <div class="work-head">
+                    <p class="eyebrow">( 03 — Selected concepts )</p>
+                    <h2 class="title split">Stories we would <em>love to tell.</em></h2>
+                    <p class="work-note fade-up">Concept projects imagined by the studio to show our approach.</p>
+                </div>
+
+                <ul class="work-list">
+                    <li class="work-item" data-img="assets/img/leather.jpg">
+                        <span class="work-index">01</span>
+                        <span class="work-name">Maison Aurèle</span>
+                        <span class="work-type">Leather goods — Brand identity</span>
+                        <span class="work-year">Concept</span>
+                    </li>
+                    <li class="work-item" data-img="assets/img/heels.jpg">
+                        <span class="work-index">02</span>
+                        <span class="work-name">Atelier Noctis</span>
+                        <span class="work-type">Couture — Social campaign</span>
+                        <span class="work-year">Concept</span>
+                    </li>
+                    <li class="work-item" data-img="assets/img/spiral.jpg">
+                        <span class="work-index">03</span>
+                        <span class="work-name">Séraphine</span>
+                        <span class="work-type">Fine jewellery — Website</span>
+                        <span class="work-year">Concept</span>
+                    </li>
+                    <li class="work-item" data-img="assets/img/vault.jpg">
+                        <span class="work-index">04</span>
+                        <span class="work-name">Hôtel Velours</span>
+                        <span class="work-type">Hospitality — Art direction</span>
+                        <span class="work-year">Concept</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Galerie en parallaxe -->
+            <div class="gallery">
+                <p class="gallery-word" aria-hidden="true">savoir-faire</p>
+                <figure class="g g1 reveal-img"><img src="assets/img/paris.jpg" alt="Paris rooftops and the Eiffel Tower" data-speed="0.9" loading="lazy"></figure>
+                <figure class="g g2 reveal-img"><img src="assets/img/camera.jpg" alt="Photographer holding a vintage camera" data-speed="1.2" loading="lazy"></figure>
+                <figure class="g g3 reveal-img"><img src="assets/img/clouds.jpg" alt="Sea of clouds over the hills" data-speed="0.8" loading="lazy"></figure>
+                <figure class="g g4 reveal-img"><img src="assets/img/desk.jpg" alt="A designer’s desk seen from above" data-speed="1.1" loading="lazy"></figure>
+            </div>
+        </section>
+
+        <!-- ================= MÉTHODE ================= -->
+        <section class="method" id="method">
+            <div class="container">
+                <p class="eyebrow">( 04 — Method )</p>
+                <h2 class="title split">From first spark <em>to full orbit.</em></h2>
+
+                <div class="orbit-wrap">
+                    <svg class="orbit-svg" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+                        <path class="orbit-path" d="M0 260 C 220 260, 280 60, 500 60 S 780 240, 1000 40" fill="none"/>
+                    </svg>
+                    <ol class="steps">
+                        <li class="step"><span class="step-num">I</span><h3>Listen</h3><p>We immerse ourselves in your heritage, your clients and your ambitions.</p></li>
+                        <li class="step"><span class="step-num">II</span><h3>Imagine</h3><p>We explore territories, moods and concepts until one idea shines brighter.</p></li>
+                        <li class="step"><span class="step-num">III</span><h3>Craft</h3><p>Every word, image and interaction is designed and refined in-house.</p></li>
+                        <li class="step"><span class="step-num">IV</span><h3>Launch</h3><p>We release, measure and nurture your brand across every channel.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CITATION SUR VIDÉO ================= -->
+        <section class="quote">
+            <video class="quote-video" src="assets/video/stars.mp4" poster="assets/video/stars.jpg" muted loop playsinline preload="metadata"></video>
+            <div class="quote-shade"></div>
+            <blockquote class="container">
+                <p class="quote-text">True luxury is never loud. <em>It is remembered.</em></p>
+                <cite>— The Com’ète studio</cite>
+            </blockquote>
+        </section>
+
+        <!-- ================= STUDIO ================= -->
+        <section class="studio" id="studio">
+            <div class="container">
+                <div class="studio-head">
+                    <p class="eyebrow">( 05 — Studio )</p>
+                    <h2 class="title split">Six talents, <em>one constellation.</em></h2>
+                </div>
+
+                <div class="team">
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">01</span><h3>Copywriter</h3><p>Words, tone of voice and storytelling.</p></article>
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">02</span><h3>Graphic designer</h3><p>Identities, typography and print.</p></article>
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">03</span><h3>Videographer</h3><p>Films, reels and campaign visuals.</p></article>
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">04</span><h3>Developer</h3><p>Fast, accessible and robust websites.</p></article>
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">05</span><h3>Web designer</h3><p>Elegant pages, built around the brand.</p></article>
+                    <article class="member tilt"><div class="member-shine"></div><svg class="member-star"><use href="#star"/></svg><span class="member-num">06</span><h3>UX / UI designer</h3><p>Journeys that feel effortless.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTEURS ================= -->
+        <section class="sectors">
+            <p class="eyebrow container">( Worlds we speak fluently )</p>
+            <div class="sectors-rows" aria-label="Haute couture, leather goods, fine jewellery, perfume, watchmaking, hospitality">
+                <div class="sectors-row" data-dir="-1"><span>Haute couture</span><svg><use href="#star"/></svg><span>Leather goods</span><svg><use href="#star"/></svg><span>Fine jewellery</span><svg><use href="#star"/></svg><span>Haute couture</span><svg><use href="#star"/></svg><span>Leather goods</span><svg><use href="#star"/></svg><span>Fine jewellery</span><svg><use href="#star"/></svg></div>
+                <div class="sectors-row outline" data-dir="1"><span>Perfume</span><svg><use href="#star"/></svg><span>Watchmaking</span><svg><use href="#star"/></svg><span>Hospitality</span><svg><use href="#star"/></svg><span>Perfume</span><svg><use href="#star"/></svg><span>Watchmaking</span><svg><use href="#star"/></svg><span>Hospitality</span><svg><use href="#star"/></svg></div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="contact" id="contact">
+            <video class="contact-video" src="assets/video/arc.mp4" poster="assets/video/arc.jpg" muted loop playsinline preload="metadata"></video>
+            <div class="contact-shade"></div>
+            <div class="container contact-inner">
+                <p class="eyebrow">( 06 — Contact )</p>
+                <h2 class="contact-title split">Let’s write <em>your next chapter.</em></h2>
+                <p class="contact-text fade-up">Tell us about your maison, your launch or your idea. We answer every request personally.</p>
+                <a href="mailto:contact@comete-agency.com" class="contact-mail magnetic"><span>contact@comete-agency.com</span></a>
+                <div class="contact-info fade-up">
+                    <span>Paris, France</span>
+                    <span>Com’ète SAS</span>
+                    <span>EN · FR</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <p class="footer-motto">Style. Creativity. <em>Excellence.</em></p>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#work">Work</a>
+                <a href="#studio">Studio</a>
+                <a href="#top" class="back-top">Back to top ↑</a>
+            </nav>
+        </div>
+        <p class="footer-word" aria-hidden="true">Com<svg><use href="#star"/></svg>ète</p>
+        <div class="container footer-bottom">
+            <span>© <span class="year">2026</span> Com’ète SAS · Paris</span>
+            <span>Designed by Studio Com’ète</span>
+        </div>
+    </footer>
+
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script src="js/vendor/SplitText.min.js"></script>
+    <script src="js/vendor/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+    <script type="module" src="js/hero3d.js"></script>
+</body>
+</html>
